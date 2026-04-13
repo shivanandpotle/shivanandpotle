@@ -77,14 +77,13 @@ Students wasting hours waiting & professors overloaded with scheduling chaos
 ---
 
 ## 📈 GitHub Stats
-
-![Raj's GitHub stats](https://github-readme-stats.vercel.app/api?username=shivanandpotle\&show_icons=true\&theme=tokyonight)
+![Shiva's GitHub stats](https://github-readme-stats.vercel.app/api?username=shivanandpotle&show_icons=true&theme=tokyonight)
 
 ---
 
 ## 📫 Connect With Me
 
-* 📧 Email: shivanandpotle41@gmail.com(mailto:shivanandpotle41@gmail.com)
+* 📧 Email: [shivanandpotle41@gmail.com](mailto:shivanandpotle41@gmail.com)
 * 💼 LinkedIn: https://linkedin.com/in/shivanandpotle
 
 ---
